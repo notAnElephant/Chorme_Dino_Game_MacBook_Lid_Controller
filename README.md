@@ -2,6 +2,8 @@
 
 Did you know that your M-series MacBook has a lid sensor? Me neither, until I found [this project](https://github.com/samhenrigold/LidAngleSensor) on GitHub (check it out btw, it's a lot of fun). It is precise enough to tell you the angle of the lid in degrees. This gave me an idea...
 
+[Watch me do it](https://imgur.com/a/AU4h2D2)
+
 ## Control the famous "oh shoot, I got no internet" dino game with your MacBook's lid
 
 Control Chrome's Dino game using your MacBook's lid angle as an input device.
@@ -15,7 +17,7 @@ Obviously, you can play any game with this script...as long as it only uses like
 
 ## Requirements
 
-- A MacBook with an M1 or later chip
+- A MacBook with an M1 or later chip - honestly I don't really know what models are supported, so feel free to be angry if yours doesn't. I tested this on an M4 MBP, if that helps
 - Python 3.8+
 - Chrome
 - **Gentle hands.** Please, for the sake of goodness, do not break your screen playing a game like this (or do, I really don't care)
@@ -27,3 +29,7 @@ Obviously, you can play any game with this script...as long as it only uses like
 3. Open the [Dino game](chrome://dino) in Chrome
 4. Run the script: `python main.py`
 5. Optional: try not to break your laptop. Enjoy!
+
+# Tech stack
+- Python
+- [Pybooklid](https://github.com/tcsenpai/pybooklid)
